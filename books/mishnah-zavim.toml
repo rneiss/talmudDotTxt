@@ -1,0 +1,42 @@
+title = "Mishnah Zavim"
+he_title = "משנה זבים"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Tahorot"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Zavim"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Zavim"
+group = "Rishonim"
+he = "Torat-Emet"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Zavim"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Zavim"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Zavim"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

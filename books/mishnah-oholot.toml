@@ -1,0 +1,43 @@
+title = "Mishnah Oholot"
+he_title = "משנה אהלות"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Tahorot"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Oholot"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Oholot"
+group = "Rishonim"
+he = "Torat-Emet"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Oholot"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Oholot"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Oholot"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

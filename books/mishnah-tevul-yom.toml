@@ -1,0 +1,42 @@
+title = "Mishnah Tevul Yom"
+he_title = "משנה טבול יום"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Tahorot"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Tevul Yom"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Tevul Yom"
+group = "Rishonim"
+he = "Torat-Emet"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Tevul Yom"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Tevul Yom"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Tevul Yom"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

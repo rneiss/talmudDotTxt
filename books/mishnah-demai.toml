@@ -1,0 +1,42 @@
+title = "Mishnah Demai"
+he_title = "משנה דמאי"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Zeraim"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Demai"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Demai"
+group = "Rishonim"
+he = "Torat-Emet"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Demai"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Demai"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Demai"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

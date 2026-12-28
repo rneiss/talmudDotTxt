@@ -1,0 +1,53 @@
+title = "Pirkei Avot"
+he_title = "משנה אבות"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Nezikin"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Pirkei Avot"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Rabbeinu Yonah"
+he_name = "רבינו יונה"
+title = "Rabbeinu Yonah on Pirkei Avot"
+group = "Rishonim"
+he = "Pirkei Avot, Berlin, 1848"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Pirkei Avot"
+group = "Rishonim"
+he = "ToratEmet"
+en = ["Sefaria Community Translation", "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020"]
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Pirkei Avot"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+en = "Tosafot Yom Tov on Avot, trans. Dov Dukhovny, 2018"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Pirkei Avot"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Pirkei Avot"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

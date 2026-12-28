@@ -1,8 +1,8 @@
-# Torah.txt: Talmud
+# Torah.txt: Mishnah and Talmud
 
 Jewish texts, plain and simple: <https://rneiss.github.io/talmudDotTxt/>
 
-The Babylonian Talmud in vocalized Aramaic and English with commentaries, in plain HTML and CSS with no JavaScript. It is the companion of [torahDotTxt](https://github.com/rneiss/torahDotTxt), which has the Tanakh.
+The Mishnah and the Babylonian Talmud, vocalized and in English, with commentaries, in plain HTML and CSS with no JavaScript. It is the companion of [torahDotTxt](https://github.com/rneiss/torahDotTxt), which has the Tanakh.
 
 ## Building
 
@@ -17,7 +17,7 @@ Changes to the scripts or styles in torahDotTxt reach this site by themselves: e
 
 ## Changing things
 
-- `config.toml`: the site's name, address and list of tractates
+- `config.toml`: the site's name, address and list of tractates (the Mishnah's are named `mishnah-...`, plus `pirkei-avot`)
 - `books/*.toml`: the commentaries for each tractate and the exact version of each text
 
 ## Texts and licenses

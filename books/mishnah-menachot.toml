@@ -1,0 +1,43 @@
+title = "Mishnah Menachot"
+he_title = "משנה מנחות"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Kodashim"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Menachot"
+group = "Rishonim"
+he = "Vilna edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Menachot"
+group = "Rishonim"
+he = "Torat-Emet"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Menachot"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Menachot"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Menachot"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

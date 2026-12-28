@@ -1,0 +1,42 @@
+title = "Mishnah Nazir"
+he_title = "משנה נזיר"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Nashim"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Nazir"
+group = "Rishonim"
+he = "Vilna edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Nazir"
+group = "Rishonim"
+he = "Torat-Emet"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Nazir"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Nazir"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Nazir"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

@@ -1,0 +1,44 @@
+title = "Mishnah Eruvin"
+he_title = "משנה עירובין"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Moed"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Eruvin"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Eruvin"
+group = "Rishonim"
+he = "Torat-Emet"
+en = ["Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020", "Sefaria Community Translation"]
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Eruvin"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Tosafot Rabbi Akiva Eiger on Mishnah Eruvin"
+group = "Acharonim"
+he = "Vilna, 1908-1909"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Eruvin"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

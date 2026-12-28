@@ -1,0 +1,37 @@
+title = "Mishnah Yadayim"
+he_title = "משנה ידים"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Tahorot"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Yadayim"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Yadayim"
+group = "Rishonim"
+he = "Torat-Emet"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Yadayim"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Yadayim"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"

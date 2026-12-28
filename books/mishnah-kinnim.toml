@@ -1,0 +1,36 @@
+title = "Mishnah Kinnim"
+he_title = "משנה קינים"
+collection = "Mishnah"
+numbering = "mishnah"
+section = "Seder Kodashim"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
+he = "Torat Emet 357"
+
+[[commentaries]]
+name = "Rambam"
+he_name = "רמב\"ם"
+title = "Rambam on Mishnah Kinnim"
+group = "Rishonim"
+he = "Vilna edition"
+
+[[commentaries]]
+name = "Bartenura"
+he_name = "ברטנורא"
+title = "Bartenura on Mishnah Kinnim"
+group = "Rishonim"
+he = "Torat-Emet"
+en = "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020"
+
+[[commentaries]]
+name = "Tosafot Yom Tov"
+he_name = "תוספות יום טוב"
+title = "Tosafot Yom Tov on Mishnah Kinnim"
+group = "Acharonim"
+he = "Mishnah, ed. Romm, Vilna 1913"
+
+[[commentaries]]
+name = "Joshua Kulp"
+he_name = "יהושע קולפ"
+title = "English Explanation of Mishnah Kinnim"
+group = "Modern"
+en = "Mishnah Yomit by Dr. Joshua Kulp"
