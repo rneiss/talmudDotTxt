@@ -1,0 +1,17 @@
+# The scripts, styles, About page, title, tagline and allowed licenses are in ../torahDotTxt.
+name = "Talmud"
+he_name = "תלמוד"
+site_url = "https://rneiss.github.io/talmudDotTxt/"  # link previews need the full address of the image
+companion = "../torahDotTxt"  # also listed on the home page
+link_citations = true  # verses cited in the English link to the companion
+numbering = "daf"  # pages are 2a, 2b, 3a... instead of chapters
+
+# In order. Each book is described in books/<name>.toml.
+books = [
+    "berakhot",
+    "shabbat", "eruvin", "pesachim", "rosh-hashanah", "yoma", "sukkah", "beitzah", "taanit", "megillah", "moed-katan", "chagigah",
+    "yevamot", "ketubot", "nedarim", "nazir", "sotah", "gittin", "kiddushin",
+    "bava-kamma", "bava-metzia", "bava-batra", "sanhedrin", "makkot", "shevuot", "avodah-zarah", "horayot",
+    "zevachim", "menachot", "chullin", "bekhorot", "arakhin", "temurah", "keritot", "meilah", "tamid",
+    "niddah",
+]

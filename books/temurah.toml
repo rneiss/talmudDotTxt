@@ -1,0 +1,33 @@
+title = "Temurah"
+he_title = "תמורה"
+section = "Seder Kodashim"
+en = "William Davidson Edition - English"
+he = "William Davidson Edition - Vocalized Aramaic"
+
+[[commentaries]]
+name = "Rashi"
+he_name = "רש\"י"
+title = "Rashi on Temurah"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Tosafot"
+he_name = "תוספות"
+title = "Tosafot on Temurah"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Chiddushei Rabbi Akiva Eiger on Temurah"
+group = "Acharonim"
+he = "Chiddushei Rabbi Akiva Eiger, Warsaw 1892"
+
+[[commentaries]]
+name = "Steinsaltz"
+he_name = "שטיינזלץ"
+title = "Steinsaltz on Temurah"
+group = "Modern"
+he = "William Davidson Edition - Hebrew"

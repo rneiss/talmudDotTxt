@@ -1,0 +1,35 @@
+title = "Horayot"
+he_title = "הוריות"
+section = "Seder Nezikin"
+en = "William Davidson Edition - English"
+he = "William Davidson Edition - Vocalized Aramaic"
+
+[[commentaries]]
+name = "Rashi"
+he_name = "רש\"י"
+title = "Rashi on Horayot"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Tosafot"
+he_name = "תוספות"
+title = "Tosafot on Horayot"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Rabbeinu Chananel"
+he_name = "רבינו חננאל"
+title = "Rabbeinu Chananel on Horayot"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Steinsaltz"
+he_name = "שטיינזלץ"
+title = "Steinsaltz on Horayot"
+group = "Modern"
+he = "William Davidson Edition - Hebrew"

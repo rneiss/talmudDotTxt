@@ -1,0 +1,49 @@
+title = "Sukkah"
+he_title = "סוכה"
+section = "Seder Moed"
+en = "William Davidson Edition - English"
+he = "William Davidson Edition - Vocalized Aramaic"
+
+[[commentaries]]
+name = "Rashi"
+he_name = "רש\"י"
+title = "Rashi on Sukkah"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Tosafot"
+he_name = "תוספות"
+title = "Tosafot on Sukkah"
+group = "Rishonim"
+he = "Vilna Edition"
+en = "Sefaria Community Translation"
+
+[[commentaries]]
+name = "Rabbeinu Chananel"
+he_name = "רבינו חננאל"
+title = "Rabbeinu Chananel on Sukkah"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Ramban"
+he_name = "רמב\"ן"
+title = "Chiddushei Ramban on Sukkah"
+group = "Rishonim"
+he = "Chiddushei HaRamban, Jerusalem 1928-29"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Chiddushei Rabbi Akiva Eiger on Sukkah"
+group = "Acharonim"
+he = "Chiddushei Rabbi Akiva Eiger, Warsaw 1892"
+
+[[commentaries]]
+name = "Steinsaltz"
+he_name = "שטיינזלץ"
+title = "Steinsaltz on Sukkah"
+group = "Modern"
+he = "William Davidson Edition - Hebrew"

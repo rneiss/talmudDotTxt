@@ -1,0 +1,12 @@
+title = "Tamid"
+he_title = "תמיד"
+section = "Seder Kodashim"
+en = "William Davidson Edition - English"
+he = "William Davidson Edition - Vocalized Aramaic"
+
+[[commentaries]]
+name = "Steinsaltz"
+he_name = "שטיינזלץ"
+title = "Steinsaltz on Tamid"
+group = "Modern"
+he = "William Davidson Edition - Hebrew"

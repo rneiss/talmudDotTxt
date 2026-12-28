@@ -1,0 +1,47 @@
+title = "Moed Katan"
+he_title = "מועד קטן"
+section = "Seder Moed"
+en = "William Davidson Edition - English"
+he = "William Davidson Edition - Vocalized Aramaic"
+
+[[commentaries]]
+name = "Rashi"
+he_name = "רש\"י"
+title = "Rashi on Moed Katan"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Tosafot"
+he_name = "תוספות"
+title = "Tosafot on Moed Katan"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Rabbeinu Chananel"
+he_name = "רבינו חננאל"
+title = "Rabbeinu Chananel on Moed Katan"
+group = "Rishonim"
+he = "Vilna Edition"
+
+[[commentaries]]
+name = "Ramban"
+he_name = "רמב\"ן"
+title = "Chiddushei Ramban on Moed Katan"
+group = "Rishonim"
+he = "Chiddushei HaRamban, Jerusalem 1928-29"
+
+[[commentaries]]
+name = "Rabbi Akiva Eiger"
+he_name = "רבי עקיבא איגר"
+title = "Chiddushei Rabbi Akiva Eiger on Moed Katan"
+group = "Acharonim"
+he = "Chiddushei Rabbi Akiva Eiger, Warsaw 1892"
+
+[[commentaries]]
+name = "Steinsaltz"
+he_name = "שטיינזלץ"
+title = "Steinsaltz on Moed Katan"
+group = "Modern"
+he = "William Davidson Edition - Hebrew"

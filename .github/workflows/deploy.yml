@@ -1,0 +1,63 @@
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "47 9 3 * *"  # the 3rd of each month, after Sefaria refreshes its export
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: talmudDotTxt
+    permissions:
+      contents: write  # to commit last-updated.txt
+    steps:
+      # The two repos sit side by side: this one has the settings and tractates, the other the scripts and styles.
+      - uses: actions/checkout@v7
+        with:
+          path: talmudDotTxt
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ github.repository_owner }}/torahDotTxt
+          path: torahDotTxt
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      # Always a fresh download from the Sefaria export; the texts are never stored in the repo.
+      - run: python ../torahDotTxt/fetch.py
+      - run: python ../torahDotTxt/build.py
+      # Also counts as activity, so GitHub does not pause the schedule after 60 quiet days.
+      # Skipped on pushes, so nobody has to pull before their next push.
+      - name: Commit the new date
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git add last-updated.txt
+          git diff --cached --quiet || { git commit -m "Update texts from the Sefaria export"; git push; }
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: talmudDotTxt/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
