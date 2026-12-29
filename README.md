@@ -23,3 +23,7 @@ Changes to the scripts or styles in torahDotTxt reach this site by themselves: e
 ## Texts and licenses
 
 The texts come from the [Sefaria export](https://github.com/Sefaria/Sefaria-Export) and are not stored in this repository. Each has its own license, listed on the site under [Versions and licenses](https://rneiss.github.io/talmudDotTxt/credits.html). Some do not allow commercial use.
+
+## License
+
+The settings in this repository are under the [MIT License](LICENSE), copyright (c) 2026 Russel Neiss. The scripts and styles are in [torahDotTxt](https://github.com/rneiss/torahDotTxt#license), under the same license. It does not cover the texts, as explained above.
