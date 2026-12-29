@@ -1,8 +1,8 @@
-# Torah.txt: Mishnah, Talmud and Chasidut
+# Torah.txt: Mishnah, Talmud and Chasidus
 
 Jewish texts, plain and simple: <https://rneiss.github.io/talmudDotTxt/>
 
-The Mishnah and the Babylonian Talmud, vocalized and in English, with commentaries, and books of Chasidut, many of them only in Hebrew, in plain HTML and CSS with no JavaScript. It is the companion of [torahDotTxt](https://github.com/rneiss/torahDotTxt), which has the Tanakh and Midrash.
+The Mishnah and the Babylonian Talmud, vocalized and in English, with commentaries, and books of Chasidus, many of them only in Hebrew, in plain HTML and CSS with no JavaScript. It is the companion of [torahDotTxt](https://github.com/rneiss/torahDotTxt), which has the Tanakh and Midrash.
 
 ## Building
 
