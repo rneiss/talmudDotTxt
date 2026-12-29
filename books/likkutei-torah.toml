@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Chabad"
 en = "Sefaria Community Translation"
 he = "Kehot Publication Society"
-note = "Mostly Hebrew"
 split = ["Shir HaShirim", "Supplements"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

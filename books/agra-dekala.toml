@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Other Works"
 en = "Sefaria Community Translation"
 he = "Agra DeKala, Brooklyn, N.Y., 1993"
-note = "Mostly Hebrew"
 split = ["Insights on Midrash, Targum and Rashi on Bereshit, Noach and Lech Lecha"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

@@ -4,7 +4,6 @@ collection = "Chasidus"
 numbering = "midrash"
 section = "R' Tzadok HaKohen"
 he = "R' Zadok -- Likutei Maamarim"
-note = "Hebrew only"
 split = ["Compositions on the Festivals"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

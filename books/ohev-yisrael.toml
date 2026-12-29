@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Other Works"
 en = "Sefaria Community Translation"
 he = "Ohev Yisrael, Zhitomir, 1863."
-note = "Mostly Hebrew"
 split = ["Selections"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

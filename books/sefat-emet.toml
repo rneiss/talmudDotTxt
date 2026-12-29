@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Other Works"
 en = "Sefaria Community Translation"
 he = "Sefat emet, Piotrków, 1905-1908"
-note = "Mostly Hebrew"
 split = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "R' Tzadok HaKohen"
 en = "Sefaria Community Translation"
 he = "Tzidkat HaTzadick, Lublin, 1913"
-note = "Mostly Hebrew"
 batch = 20  # chapters on a page
 he_page = "פרק "
 pages = "Sections"

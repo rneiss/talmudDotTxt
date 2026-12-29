@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Izhbitz"
 en = "Sefaria Community Translation"
 he = "Sod Yesharim, Warsaw 1902-1908"
-note = "Mostly Hebrew"
 split = ["Rosh Hashanah", "Sukkot"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

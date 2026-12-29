@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Early Works"
 en = "Sefaria Community Translation"
 he = "Noam Elimelech, Lvov, 1788"
-note = "Mostly Hebrew"
 split = ["Sefer Bereshit", "Sefer Shemot", "Sefer Vayikra", "Sefer Bamidbar", "Sefer Devarim", "Additions"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"

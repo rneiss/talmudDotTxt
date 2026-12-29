@@ -388,5 +388,767 @@
   "<li>Yosher Divrei Emet, English: <a href=\"https://www.sefaria.org\">Sefaria Community Translation</a> (CC0)</li>",
   "<li>Zera Kodesh, original: <a href=\"https://www.nli.org.il/he/books/NNL_ALEPH001741731\">Lʹviv, 1868</a> (Public Domain)</li>",
   "<li>Zera Kodesh, English: <a href=\"https://www.sefaria.org\">Sefaria Community Translation</a> (CC0)</li>"
- ]
+ ],
+ "translated": {
+  "Mishnah Berakhot": [
+   57,
+   57
+  ],
+  "Mishnah Peah": [
+   69,
+   69
+  ],
+  "Mishnah Demai": [
+   53,
+   53
+  ],
+  "Mishnah Kilayim": [
+   77,
+   77
+  ],
+  "Mishnah Sheviit": [
+   89,
+   89
+  ],
+  "Mishnah Terumot": [
+   101,
+   101
+  ],
+  "Mishnah Maasrot": [
+   40,
+   40
+  ],
+  "Mishnah Maaser Sheni": [
+   57,
+   57
+  ],
+  "Mishnah Challah": [
+   38,
+   38
+  ],
+  "Mishnah Orlah": [
+   35,
+   35
+  ],
+  "Mishnah Bikkurim": [
+   39,
+   39
+  ],
+  "Mishnah Shabbat": [
+   139,
+   139
+  ],
+  "Mishnah Eruvin": [
+   96,
+   96
+  ],
+  "Mishnah Pesachim": [
+   89,
+   89
+  ],
+  "Mishnah Shekalim": [
+   52,
+   52
+  ],
+  "Mishnah Yoma": [
+   61,
+   61
+  ],
+  "Mishnah Sukkah": [
+   53,
+   53
+  ],
+  "Mishnah Beitzah": [
+   42,
+   42
+  ],
+  "Mishnah Rosh Hashanah": [
+   35,
+   35
+  ],
+  "Mishnah Ta'anit": [
+   34,
+   34
+  ],
+  "Mishnah Megillah": [
+   33,
+   33
+  ],
+  "Mishnah Moed Katan": [
+   24,
+   24
+  ],
+  "Mishnah Chagigah": [
+   23,
+   23
+  ],
+  "Mishnah Yevamot": [
+   128,
+   128
+  ],
+  "Mishnah Ketubot": [
+   111,
+   111
+  ],
+  "Mishnah Nedarim": [
+   90,
+   90
+  ],
+  "Mishnah Nazir": [
+   60,
+   60
+  ],
+  "Mishnah Sotah": [
+   67,
+   67
+  ],
+  "Mishnah Gittin": [
+   75,
+   75
+  ],
+  "Mishnah Kiddushin": [
+   47,
+   47
+  ],
+  "Mishnah Bava Kamma": [
+   79,
+   79
+  ],
+  "Mishnah Bava Metzia": [
+   101,
+   101
+  ],
+  "Mishnah Bava Batra": [
+   86,
+   86
+  ],
+  "Mishnah Sanhedrin": [
+   71,
+   71
+  ],
+  "Mishnah Makkot": [
+   34,
+   34
+  ],
+  "Mishnah Shevuot": [
+   62,
+   62
+  ],
+  "Mishnah Eduyot": [
+   74,
+   74
+  ],
+  "Mishnah Avodah Zarah": [
+   50,
+   50
+  ],
+  "Pirkei Avot": [
+   108,
+   108
+  ],
+  "Mishnah Horayot": [
+   20,
+   20
+  ],
+  "Mishnah Zevachim": [
+   101,
+   101
+  ],
+  "Mishnah Menachot": [
+   93,
+   93
+  ],
+  "Mishnah Chullin": [
+   74,
+   74
+  ],
+  "Mishnah Bekhorot": [
+   73,
+   73
+  ],
+  "Mishnah Arakhin": [
+   50,
+   50
+  ],
+  "Mishnah Temurah": [
+   35,
+   35
+  ],
+  "Mishnah Keritot": [
+   43,
+   43
+  ],
+  "Mishnah Meilah": [
+   38,
+   38
+  ],
+  "Mishnah Tamid": [
+   34,
+   34
+  ],
+  "Mishnah Middot": [
+   34,
+   34
+  ],
+  "Mishnah Kinnim": [
+   15,
+   15
+  ],
+  "Mishnah Kelim": [
+   254,
+   254
+  ],
+  "Mishnah Oholot": [
+   134,
+   134
+  ],
+  "Mishnah Negaim": [
+   115,
+   115
+  ],
+  "Mishnah Parah": [
+   96,
+   96
+  ],
+  "Mishnah Tahorot": [
+   92,
+   92
+  ],
+  "Mishnah Mikvaot": [
+   71,
+   71
+  ],
+  "Mishnah Niddah": [
+   79,
+   79
+  ],
+  "Mishnah Makhshirin": [
+   54,
+   54
+  ],
+  "Mishnah Zavim": [
+   32,
+   32
+  ],
+  "Mishnah Tevul Yom": [
+   26,
+   26
+  ],
+  "Mishnah Yadayim": [
+   22,
+   22
+  ],
+  "Mishnah Oktzin": [
+   28,
+   28
+  ],
+  "Berakhot": [
+   2749,
+   2740
+  ],
+  "Shabbat": [
+   3778,
+   3754
+  ],
+  "Eruvin": [
+   3646,
+   3636
+  ],
+  "Pesachim": [
+   3519,
+   3509
+  ],
+  "Rosh Hashanah": [
+   1025,
+   1021
+  ],
+  "Yoma": [
+   2271,
+   2263
+  ],
+  "Sukkah": [
+   1361,
+   1356
+  ],
+  "Beitzah": [
+   1151,
+   1146
+  ],
+  "Taanit": [
+   895,
+   891
+  ],
+  "Megillah": [
+   1213,
+   1209
+  ],
+  "Moed Katan": [
+   1026,
+   1023
+  ],
+  "Chagigah": [
+   735,
+   732
+  ],
+  "Yevamot": [
+   3869,
+   3853
+  ],
+  "Ketubot": [
+   3038,
+   3025
+  ],
+  "Nedarim": [
+   1509,
+   1498
+  ],
+  "Nazir": [
+   1299,
+   1290
+  ],
+  "Sotah": [
+   1635,
+   1626
+  ],
+  "Gittin": [
+   2992,
+   2983
+  ],
+  "Kiddushin": [
+   2406,
+   2402
+  ],
+  "Bava Kamma": [
+   4314,
+   4304
+  ],
+  "Bava Metzia": [
+   3660,
+   3650
+  ],
+  "Bava Batra": [
+   3804,
+   3794
+  ],
+  "Sanhedrin": [
+   4171,
+   4160
+  ],
+  "Makkot": [
+   709,
+   706
+  ],
+  "Shevuot": [
+   1555,
+   1547
+  ],
+  "Avodah Zarah": [
+   2131,
+   2126
+  ],
+  "Horayot": [
+   451,
+   448
+  ],
+  "Zevachim": [
+   3817,
+   3803
+  ],
+  "Menachot": [
+   3783,
+   3770
+  ],
+  "Chullin": [
+   4393,
+   4381
+  ],
+  "Bekhorot": [
+   1957,
+   1948
+  ],
+  "Arakhin": [
+   1183,
+   1175
+  ],
+  "Temurah": [
+   1150,
+   1143
+  ],
+  "Keritot": [
+   1211,
+   1205
+  ],
+  "Meilah": [
+   515,
+   509
+  ],
+  "Tamid": [
+   207,
+   200
+  ],
+  "Niddah": [
+   2665,
+   2655
+  ],
+  "Tzava'at HaRivash": [
+   312,
+   312
+  ],
+  "Ben Porat Yosef": [
+   3215,
+   8
+  ],
+  "Kedushat Levi": [
+   1483,
+   847
+  ],
+  "Maggid Devarav leYaakov": [
+   277,
+   7
+  ],
+  "Me'or Einayim": [
+   736,
+   94
+  ],
+  "Noam Elimelekh": [
+   1558,
+   212
+  ],
+  "Peri HaAretz": [
+   203,
+   78
+  ],
+  "Toldot Yaakov Yosef": [
+   6821,
+   46
+  ],
+  "Tzofnat Paneach": [
+   2731,
+   2
+  ],
+  "Tanya": [
+   1623,
+   1623
+  ],
+  "Derekh Mitzvotekha": [
+   431,
+   6
+  ],
+  "Likkutei Torah": [
+   5166,
+   3
+  ],
+  "Torah Ohr": [
+   3082,
+   192
+  ],
+  "Likutei Moharan": [
+   7174,
+   7107
+  ],
+  "Chayei Moharan": [
+   628,
+   34
+  ],
+  "Sefer HaMiddot": [
+   2701,
+   2698
+  ],
+  "Sippurei Maasiyot": [
+   512,
+   501
+  ],
+  "Mei HaShiloach": [
+   1486,
+   599
+  ],
+  "Sod Yesharim": [
+   1292,
+   22
+  ],
+  "Tzidkat HaTzadik": [
+   271,
+   19
+  ],
+  "Divrei Chalomot": [
+   34,
+   2
+  ],
+  "Divrei Soferim": [
+   65,
+   3
+  ],
+  "Dover Tzedek": [
+   331,
+   0
+  ],
+  "Et HaOchel": [
+   18,
+   1
+  ],
+  "Kometz HaMinchah": [
+   214,
+   1
+  ],
+  "Likkutei Maamarim": [
+   171,
+   0
+  ],
+  "Machshavot Charutz": [
+   210,
+   0
+  ],
+  "Ohr Zarua LaTzadik": [
+   475,
+   5
+  ],
+  "Peri Tzadik": [
+   1913,
+   42
+  ],
+  "Poked Akarim": [
+   61,
+   0
+  ],
+  "Resisei Layla": [
+   158,
+   11
+  ],
+  "Sichat Malakhei HaSharet": [
+   176,
+   0
+  ],
+  "Sichat Shedim": [
+   16,
+   0
+  ],
+  "Takanat HaShavin": [
+   339,
+   1
+  ],
+  "Yisrael Kedoshim": [
+   189,
+   0
+  ],
+  "Bnei Machshava Tova": [
+   339,
+   339
+  ],
+  "Hakhsharat HaAvrekhim": [
+   441,
+   423
+  ],
+  "Mevo HaShearim": [
+   408,
+   408
+  ],
+  "Tzav VeZeruz": [
+   205,
+   205
+  ],
+  "Ba'al Shem Tov": [
+   1717,
+   770
+  ],
+  "Agra DeKala": [
+   4484,
+   5
+  ],
+  "Arvei Nachal": [
+   3394,
+   4
+  ],
+  "Avodat Yisrael": [
+   739,
+   21
+  ],
+  "Bat Ayin": [
+   2805,
+   41
+  ],
+  "Beit Aharon": [
+   2388,
+   8
+  ],
+  "Bnei Yissaschar": [
+   2109,
+   25
+  ],
+  "Chayyim VaChesed": [
+   1165,
+   1
+  ],
+  "Chiddushei HaRim on Torah": [
+   222,
+   1
+  ],
+  "Darkhei Yesharim": [
+   124,
+   0
+  ],
+  "Degel Machaneh Ephraim": [
+   875,
+   12
+  ],
+  "Divrei Emet": [
+   561,
+   0
+  ],
+  "Keter Shem Tov": [
+   519,
+   11
+  ],
+  "Maor VaShemesh": [
+   917,
+   8
+  ],
+  "Midrash Pinchas": [
+   473,
+   0
+  ],
+  "Ohev Yisrael": [
+   699,
+   12
+  ],
+  "Ohr HaMeir": [
+   551,
+   0
+  ],
+  "Ohr LaShamayim": [
+   644,
+   0
+  ],
+  "Sefat Emet": [
+   7094,
+   146
+  ],
+  "Sha'arei Avodah": [
+   812,
+   0
+  ],
+  "Sha'arei HaYichud VeEmunah": [
+   1092,
+   0
+  ],
+  "Shem MiShmuel": [
+   11236,
+   40
+  ],
+  "Shivchei HaBesht": [
+   342,
+   3
+  ],
+  "Tiferet Shlomo": [
+   1629,
+   63
+  ],
+  "Yakar MiPaz": [
+   60,
+   0
+  ],
+  "Yismach Moshe": [
+   2012,
+   3
+  ],
+  "Yosher Divrei Emet": [
+   110,
+   5
+  ],
+  "Zera Kodesh": [
+   1253,
+   14
+  ]
+ },
+ "commentaries": {
+  "Mishnah": {
+   "Rambam": [
+    "רמב\"ם",
+    "Rishonim",
+    5734,
+    401
+   ],
+   "Bartenura": [
+    "ברטנורא",
+    "Rishonim",
+    21204,
+    11559
+   ],
+   "Tosafot Yom Tov": [
+    "תוספות יום טוב",
+    "Acharonim",
+    15486,
+    367
+   ],
+   "Rabbi Akiva Eiger": [
+    "רבי עקיבא איגר",
+    "Acharonim",
+    2365,
+    0
+   ],
+   "Joshua Kulp": [
+    "יהושע קולפ",
+    "Modern",
+    14666,
+    14666
+   ],
+   "Rabbeinu Yonah": [
+    "רבינו יונה",
+    "Rishonim",
+    437,
+    437
+   ]
+  },
+  "Talmud": {
+   "Rashi": [
+    "רש\"י",
+    "Rishonim",
+    115563,
+    3310
+   ],
+   "Tosafot": [
+    "תוספות",
+    "Rishonim",
+    25321,
+    2289
+   ],
+   "Ramban": [
+    "רמב\"ן",
+    "Rishonim",
+    3962,
+    11
+   ],
+   "Rabbi Akiva Eiger": [
+    "רבי עקיבא איגר",
+    "Acharonim",
+    1385,
+    0
+   ],
+   "Steinsaltz": [
+    "שטיינזלץ",
+    "Modern",
+    81484,
+    13
+   ],
+   "Rabbeinu Chananel": [
+    "רבינו חננאל",
+    "Rishonim",
+    8594,
+    14
+   ],
+   "Rashbam": [
+    "רשב\"ם",
+    "Rishonim",
+    7100,
+    48
+   ]
+  },
+  "Chasidus": {
+   "Mekor Mayim Chayim": [
+    "מקור מים חיים",
+    "Acharonim",
+    1945,
+    7
+   ]
+  }
+ }
 }

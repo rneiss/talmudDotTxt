@@ -5,7 +5,6 @@ numbering = "midrash"
 section = "Other Works"
 en = "Sefaria Community Translation"
 he = "Beit Aharon, Brody, 1875."
-note = "Mostly Hebrew"
 split = ["Teachings on Torah and Holidays", "Teachings on Torah and Holidays, R' Asher (the First) of Stolin", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin, Genesis", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin, Exodus", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin, Leviticus", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin, Numbers", "Teachings on Torah and Holidays, R' Aharon (the Second) of Karlin, Deuteronomy", "Letters"]  # sections whose own sections are pages
 he_page = "פרק "
 pages = "Sections"
