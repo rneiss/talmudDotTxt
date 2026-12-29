@@ -1,0 +1,20 @@
+title = "Ba'al Shem Tov"
+he_title = "בעל שם טוב על התורה"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = ["Baal Shem Tov; mystical teachings on the weekly Torah portion; by Rabbi Eliezer Shore. 2012", "Sefaria Community Translation"]
+he = "Sefer Baal Shem Tov. Lodz, 1938"
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+
+[[commentaries]]
+name = "Mekor Mayim Chayim"
+he_name = "מקור מים חיים"
+title = "Mekor Mayim Chayim on Baal Shem Tov"
+group = "Acharonim"
+placement = "markers"  # its numbers count notes marked in the text
+en = "Sefaria Community Translation"
+he = "Sefer Baal Shem Tov. Lodz, 1938"

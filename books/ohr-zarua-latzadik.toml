@@ -1,0 +1,14 @@
+title = "Ohr Zarua LaTzadik"
+he_title = "אור זרוע לצדיק"
+collection = "Chasidut"
+numbering = "midrash"
+section = "R' Tzadok HaKohen"
+en = "Sefaria Community Translation"
+he = "R' Zadok -- Ohr Zarua LaTzadik"
+note = "Mostly Hebrew"
+split = ["Novellae", "Novellae, Rambam"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

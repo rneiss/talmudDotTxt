@@ -1,0 +1,14 @@
+title = "Shivchei HaBesht"
+he_title = "שבחי הבעש\"ט"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Shivchei HaBesht, Kopyst 1815"
+note = "Mostly Hebrew"
+batch = 25  # chapters on a page
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

@@ -1,0 +1,13 @@
+title = "Tanya"
+he_title = "תניא"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Chabad"
+en = "Kehot Publication Society English Translation"
+he = "Kehot Publication Society"
+split = ["Part I; Likkutei Amarim", "Part II; Shaar HaYichud VehaEmunah", "Part III; Iggeret HaTeshuvah", "Part IV; Iggeret HaKodesh", "Part V; Kuntres Acharon"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

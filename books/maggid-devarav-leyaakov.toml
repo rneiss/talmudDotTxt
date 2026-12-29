@@ -1,0 +1,14 @@
+title = "Maggid Devarav leYaakov"
+he_title = "מגיד דבריו ליעקב"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Early Works"
+en = "Sefaria Community Translation"
+he = "Maggid Devarav leYa'akov, Koretz, 1781"
+note = "Mostly Hebrew"
+batch = 20  # chapters on a page
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

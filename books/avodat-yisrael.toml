@@ -1,0 +1,14 @@
+title = "Avodat Yisrael"
+he_title = "עבודת ישראל"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Avodat Yisrael; Konigsberg, c. 1860."
+note = "Mostly Hebrew"
+split = ["Sefer Bereshit", "Sefer Shemot", "Sefer Vayikra", "Sefer Bamidbar", "Sefer Devarim", "Pirkei Avot"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

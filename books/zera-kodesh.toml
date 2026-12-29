@@ -1,0 +1,14 @@
+title = "Zera Kodesh"
+he_title = "זרע קודש"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Lʹviv, 1868"
+note = "Mostly Hebrew"
+split = ["On Torah", "On Festivals"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

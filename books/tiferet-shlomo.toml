@@ -1,0 +1,14 @@
+title = "Tiferet Shlomo"
+he_title = "תפארת שלמה"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Tiferet Shlomo, Warsaw, 1867"
+note = "Mostly Hebrew"
+split = ["on Torah", "on Festivals"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

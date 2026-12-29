@@ -1,0 +1,14 @@
+title = "Chayyim VaChesed"
+he_title = "חיים וחסד"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Chayim VeChesed - Hamesorah publishers, c. 2005"
+note = "Mostly Hebrew"
+batch = 50  # chapters on a page
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

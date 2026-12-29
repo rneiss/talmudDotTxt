@@ -1,0 +1,13 @@
+title = "Divrei Emet"
+he_title = "דברי אמת"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+he = "Divrei Emet, Zalkowa 1801"
+note = "Hebrew only"
+split = ["Divrei Emet on Torah"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

@@ -1,0 +1,12 @@
+title = "Sefer HaMiddot"
+he_title = "ספר המדות"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Breslov"
+en = ["The Book of Character, trans. Simcha H.", "The aleph bet book, translated by Moshe Mykoff. New York Breslov Research Institute, 1986"]
+he = ["Sefer HaMidot -- rabenubook", "Sefer HaMidot, Moghilev, 1811"]
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

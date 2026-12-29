@@ -1,0 +1,13 @@
+title = "Mei HaShiloach"
+he_title = "מי השלוח"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Izhbitz"
+en = ["Living waters, the Mei HaShiloach. Trans. and edited by Betsalel Philip Edwards, Jerusalem, J. Aronson 2001 [Revised digital edition, 2021]", "Sefaria Community Translation"]
+he = "Sefaria Vocalized Edition"
+split = ["Volume I", "Volume I, Genesis", "Volume I, Exodus", "Volume I, Leviticus", "Volume I, Numbers", "Volume I, Deuteronomy", "Volume I, Talmud", "Volume II", "Volume II, Genesis", "Volume II, Exodus", "Volume II, Numbers", "Volume II, Deuteronomy", "Volume II, Writings", "Volume II, Talmud", "Mei HaShiloach Anthology"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

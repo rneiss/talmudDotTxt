@@ -1,0 +1,14 @@
+title = "Bnei Yissaschar"
+he_title = "בני יששכר"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Other Works"
+en = "Sefaria Community Translation"
+he = "Bnei Yisaschar, Piotrkow 1883"
+note = "Mostly Hebrew"
+split = ["Nisan", "Tishrei", "Kislev and Tevet"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

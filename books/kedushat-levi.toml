@@ -1,0 +1,13 @@
+title = "Kedushat Levi"
+he_title = "קדושת לוי"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Early Works"
+en = ["Kedushat Levi translated by Rb. Eliyahu Munk", "Sefaria Community Translation"]
+he = "Kedushat Levi - Munkatch 1939"
+split = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy", "Kedushot for Purim"]  # sections whose own sections are pages
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []

@@ -1,0 +1,14 @@
+title = "Chayei Moharan"
+he_title = "חיי מוהר\"ן"
+collection = "Chasidut"
+numbering = "midrash"
+section = "Breslov"
+en = "Sefaria Community Translation"
+he = "OYW"
+note = "Mostly Hebrew"
+batch = 50  # chapters on a page
+he_page = "פרק "
+pages = "Sections"
+he_pages = "חלקים"
+all = "כל החלקים"
+commentaries = []
