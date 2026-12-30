@@ -13,7 +13,7 @@ python3 ../torahDotTxt/fetch.py    # download the texts into cache/
 python3 ../torahDotTxt/build.py    # write the site to dist/
 ```
 
-Changes to the scripts or styles in torahDotTxt reach this site by themselves: every three hours it checks whether torahDotTxt has changed, and rebuilds if so. To update it right away, use **Run workflow** in the Actions tab.
+Changes to the scripts or styles in torahDotTxt reach this site by themselves: every night it checks whether torahDotTxt has changed, and rebuilds if so. To update it right away, use **Run workflow** in the Actions tab.
 
 ## Changing things
 
