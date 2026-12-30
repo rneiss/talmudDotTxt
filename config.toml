@@ -1,6 +1,6 @@
 # The scripts, styles, About page, title, tagline and allowed licenses are in ../torahDotTxt.
 name = "Talmud"  # the heading its books are under on the home page, unless their files say otherwise
-site_url = "https://rneiss.github.io/talmudDotTxt/"  # link previews need the full address of the image
+site_url = "https://talmud.torahdottxt.org/"  # link previews need the full address of the image
 companion = "../torahDotTxt"  # also listed on the home page
 link_citations = true  # verses cited in the English link to the companion
 numbering = "daf"  # pages are 2a, 2b, 3a... instead of chapters; the Mishnah's files say "mishnah"

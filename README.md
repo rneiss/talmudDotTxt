@@ -1,6 +1,6 @@
 # Torah.txt: Mishnah, Talmud and Chasidus
 
-Jewish texts, plain and simple: <https://rneiss.github.io/talmudDotTxt/>
+Jewish texts, plain and simple: <https://talmud.torahdottxt.org/>
 
 The Mishnah and the Babylonian Talmud, vocalized and in English, with commentaries, and books of Chasidus, many of them only in Hebrew, in plain HTML and CSS with no JavaScript. It is the companion of [torahDotTxt](https://github.com/rneiss/torahDotTxt), which has the Tanakh and Midrash.
 
@@ -22,7 +22,7 @@ Changes to the scripts or styles in torahDotTxt reach this site by themselves: e
 
 ## Texts and licenses
 
-The texts come from the [Sefaria export](https://github.com/Sefaria/Sefaria-Export) and are not stored in this repository. Each has its own license, listed on the site under [Versions and licenses](https://rneiss.github.io/talmudDotTxt/credits.html). Some do not allow commercial use.
+The texts come from the [Sefaria export](https://github.com/Sefaria/Sefaria-Export) and are not stored in this repository. Each has its own license, listed on the site under [Versions and licenses](https://talmud.torahdottxt.org/credits.html). Some do not allow commercial use.
 
 ## License
 
